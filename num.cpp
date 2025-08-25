@@ -9,6 +9,8 @@ int main()
     int numero = 0;
     cout<<"Hola a todos:)"<<endl;
     cout<<"Tercera modificacion"<<endl;
+    cout<<"Cuarta modificacion"<<endl;
+
     cout << "Numero: ";
     cin >> numero;
     if (numero == 0)
