@@ -7,6 +7,7 @@ using namespace std;
 int main()
 {
     int numero = 0;
+    cout<<"Hola a todos:)"<<endl;
     cout << "Numero: ";
     cin >> numero;
     if (numero == 0)
